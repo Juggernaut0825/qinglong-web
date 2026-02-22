@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.tianjin-qinglong.ltd/sitemap.xml
