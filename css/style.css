@@ -133,3 +133,15 @@ footer .copyright{color:rgba(255,255,255,.5);font-size:.8rem}
   .page-banner{height:200px}
   .page-banner h1{font-size:1.8rem}
 }
+
+/* Legal pages (privacy / terms) */
+.legal{max-width:860px;margin:0 auto}
+.legal .updated{color:#6b7280;font-size:.9rem;margin-bottom:2.5rem;padding-bottom:1rem;border-bottom:1px solid #e5e7eb}
+.legal h2{font-size:1.35rem;color:var(--primary);margin:2.5rem 0 .9rem}
+.legal h2:first-of-type{margin-top:0}
+.legal p{line-height:1.85;color:#374151;margin-bottom:1rem}
+.legal ul{margin:0 0 1.25rem 1.25rem;list-style:disc}
+.legal li{line-height:1.85;color:#374151;margin-bottom:.5rem}
+.legal a{color:var(--primary);text-decoration:underline}
+.legal .callout{background:#f8fafc;border-left:3px solid var(--accent);padding:1.1rem 1.3rem;margin:1.25rem 0;border-radius:0 4px 4px 0}
+.legal .callout p{margin:0}
